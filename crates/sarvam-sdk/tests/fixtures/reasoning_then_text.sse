@@ -1,0 +1,16 @@
+: SYNTHETIC fixture: reasoning_content deltas stream before content deltas
+
+data: {"id":"c2","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"The user asks"},"finish_reason":null}]}
+
+data: {"id":"c2","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"reasoning_content":" for the capital."},"finish_reason":null}]}
+
+data: {"id":"c2","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"content":"New"},"finish_reason":null}]}
+
+data: {"id":"c2","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"content":" Delhi."},"finish_reason":null}]}
+
+data: {"id":"c2","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{},"finish_reason":"stop"}]}
+
+data: {"id":"c2","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[],"usage":{"prompt_tokens":12,"completion_tokens":20,"total_tokens":32,"completion_tokens_details":{"reasoning_tokens":8}}}
+
+data: [DONE]
+

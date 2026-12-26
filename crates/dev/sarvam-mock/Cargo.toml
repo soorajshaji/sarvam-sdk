@@ -1,0 +1,23 @@
+[package]
+name = "sarvam-mock"
+description = "Local mock of Sarvam's /v2 chat API for development and tests"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "sarvam-mock"
+path = "src/main.rs"
+
+[dependencies]
+axum = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros", "net", "signal"] }
+serde_json = { workspace = true }
+futures = { workspace = true }
+async-stream = { workspace = true }
+clap = { workspace = true }

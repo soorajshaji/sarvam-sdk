@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Stream fixtures are compared byte for byte.
+*.sse -text

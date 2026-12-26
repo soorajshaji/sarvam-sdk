@@ -1,0 +1,29 @@
+[package]
+name = "sarvam-sdk"
+description = "Unofficial pure Rust SDK for Sarvam AI: chat completions (V2) with streaming and a tool-calling agent loop, speech to text, text to speech, translation and decisions"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["sarvam", "llm", "speech", "translation", "indic"]
+categories = ["api-bindings"]
+
+[dependencies]
+reqwest = { workspace = true, features = ["multipart"] }
+base64 = "0.22"
+futures = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+async-trait = { workspace = true }
+bytes = { workspace = true }
+async-stream = { workspace = true }
+
+[dev-dependencies]
+wiremock = { workspace = true }
+sarvam-mock = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros"] }

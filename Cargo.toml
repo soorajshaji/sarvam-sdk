@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["crates/sarvam-sdk", "crates/sarvam-agent-kit", "crates/dev/*"]
+
+[workspace.package]
+# The SDK version. Every crate here shares it; scripts/release.ps1 changes it and tags the release.
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+rust-version = "1.88"
+repository = "https://github.com/soorajshaji/sarvam-sdk"
+
+[workspace.dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["json", "stream", "rustls", "http2"] }
+futures = "0.3"
+tokio = { version = "1", features = ["rt", "sync", "time", "macros"] }
+tokio-util = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+async-trait = "0.1"
+bytes = "1"
+axum = "0.8"
+async-stream = "0.3"
+clap = { version = "4", features = ["derive"] }
+wiremock = "0.6"
+tempfile = "3"
+
+sarvam-sdk = { path = "crates/sarvam-sdk" }
+sarvam-mock = { path = "crates/dev/sarvam-mock" }

@@ -1,0 +1,6 @@
+: SYNTHETIC fixture: connection drops before finish_reason and [DONE]
+
+data: {"id":"c5","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"role":"assistant","content":"Half"},"finish_reason":null}]}
+
+data: {"id":"c5","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"content":" a sent"},"finish_reason":null}]}
+

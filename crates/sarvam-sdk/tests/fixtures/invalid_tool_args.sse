@@ -1,0 +1,8 @@
+: SYNTHETIC fixture: model emits tool arguments that are not valid JSON
+
+data: {"id":"c6","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"role":"assistant","tool_calls":[{"index":0,"id":"call_bad","type":"function","function":{"name":"get_weather","arguments":"{\"city\": Mumbai"}}]},"finish_reason":null}]}
+
+data: {"id":"c6","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}]}
+
+data: [DONE]
+

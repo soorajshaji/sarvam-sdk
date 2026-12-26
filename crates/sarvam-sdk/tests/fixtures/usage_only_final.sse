@@ -1,0 +1,7 @@
+: SYNTHETIC fixture: final usage chunk with empty choices, then [DONE] without a blank line at EOF
+
+data: {"id":"c7","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[{"index":0,"delta":{"role":"assistant","content":"OK"},"finish_reason":"stop"}]}
+
+data: {"id":"c7","object":"chat.completion.chunk","created":1,"model":"sarvam-105b","choices":[],"usage":{"prompt_tokens":3,"completion_tokens":1,"total_tokens":4,"prompt_tokens_details":{"cached_tokens":2}}}
+
+data: [DONE]

@@ -1,0 +1,15 @@
+[package]
+name = "mcp-echo"
+description = "Tiny stdio MCP server exposing echo(text) and add(a, b), for tests and demos"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+rmcp = { version = "3.16", default-features = false, features = ["server", "macros", "transport-io"] }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros", "io-std"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+schemars = "1"

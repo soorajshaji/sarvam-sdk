@@ -3,7 +3,7 @@
 All notable changes. Versions follow [semantic versioning](https://semver.org/); before 1.0 a minor
 version may break the API. Each release has an **Upgrading** section when you need to change anything.
 
-## [0.1.1] - unreleased
+## [0.1.1] - 2026-12-26
 
 ### Fixed
 - CI on Linux and macOS: a test import used only on Windows was unused there, which `clippy -D warnings`

@@ -4,7 +4,7 @@ members = ["crates/sarvam-sdk", "crates/sarvam-agent-kit", "crates/dev/*"]
 
 [workspace.package]
 # The SDK version. Every crate here shares it; scripts/release.ps1 changes it and tags the release.
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 rust-version = "1.88"

@@ -41,9 +41,9 @@ Add it from this repository at a release tag:
 
 ```toml
 [dependencies]
-sarvam-sdk = { git = "https://github.com/soorajshaji/sarvam-sdk", tag = "v0.1.0" }
+sarvam-sdk = { git = "https://github.com/soorajshaji/sarvam-sdk", tag = "v0.1.1" }
 # Only for agent apps:
-sarvam-agent-kit = { git = "https://github.com/soorajshaji/sarvam-sdk", tag = "v0.1.0" }
+sarvam-agent-kit = { git = "https://github.com/soorajshaji/sarvam-sdk", tag = "v0.1.1" }
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 ```
 

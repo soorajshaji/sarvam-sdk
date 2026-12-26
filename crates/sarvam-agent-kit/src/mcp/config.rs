@@ -252,6 +252,7 @@ pub fn import_claude(our_path: &Path, claude_path: &Path) -> Result<Vec<String>,
 mod tests {
     use super::*;
     use serde_json::json;
+    #[cfg(windows)]
     use std::collections::HashSet;
 
     #[test]
